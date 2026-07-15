@@ -1,0 +1,6 @@
+{
+  "name": "Sarochit Super Classes",
+  "description": "Premium coaching institute website for Sarochit Super Classes in Tekari, Bihar, offering high-quality courses, expert faculty, and admissions support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
